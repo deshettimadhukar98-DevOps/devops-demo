@@ -26,7 +26,7 @@ pipeline {
         stage('Deploy to Dev') {
             steps {
                 sshagent(['dev-server-key']) {
-                    sh './deploy.sh "$DEV_SERVER"'
+                    sh './bash deploy.sh "$DEV_SERVER"'
                 }
             }
         }
