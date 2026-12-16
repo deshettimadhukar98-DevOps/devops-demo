@@ -8,7 +8,7 @@ import java.nio.charset.StandardCharsets;
 
 public class App {
     static String message() {
-        return "Hello from DevOps Demo - Version 1.0";
+        return "Hello from DevOps Demo - Version 2.0";
     }
 
     public static void main(String[] args) throws IOException {
