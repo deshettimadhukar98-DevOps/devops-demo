@@ -1,0 +1,11 @@
+[Unit]
+Description=DevOps Demo App
+After=network.target
+
+[Service]
+User=ubuntu
+ExecStart=/usr/bin/java -jar /home/ubuntu/demo-app/demo-app.jar
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
